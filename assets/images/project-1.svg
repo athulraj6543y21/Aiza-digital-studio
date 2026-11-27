@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="100%" height="100%">
+  <rect width="1200" height="900" fill="#0f0f0f"/>
+  <rect x="80" y="80" width="1040" height="740" fill="#161616" stroke="#292929" stroke-width="1"/>
+  <!-- Browser mockup bar -->
+  <rect x="80" y="80" width="1040" height="40" fill="#1c1c1c"/>
+  <circle cx="110" cy="100" r="4" fill="#444"/>
+  <circle cx="125" cy="100" r="4" fill="#444"/>
+  <circle cx="140" cy="100" r="4" fill="#444"/>
+  <rect x="180" y="92" width="300" height="16" rx="8" fill="#262626"/>
+  <!-- Minimalist editorial web page inside -->
+  <text x="140" y="240" font-family="'Syne', sans-serif" font-weight="700" font-size="52" fill="#ffffff" letter-spacing="-1">MONOCHROME.</text>
+  <text x="140" y="290" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" fill="#888888" letter-spacing="3">DIGITAL COMMERCE &amp; SPATIAL CATALOGUE</text>
+  <rect x="140" y="330" width="420" height="420" fill="#222" stroke="#333" stroke-width="1"/>
+  <rect x="580" y="330" width="480" height="200" fill="#1a1a1a" stroke="#292929" stroke-width="1"/>
+  <rect x="580" y="550" width="480" height="200" fill="#1a1a1a" stroke="#292929" stroke-width="1"/>
+</svg>
